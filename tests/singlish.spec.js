@@ -12,7 +12,7 @@ test.describe('SwiftTranslator Singlish → Sinhala', () =>
     (
       'textarea[placeholder="Input Your Singlish Text Here."]',
       inputText
-    );
+    );  
 
     const outputLocator = page.locator('div.whitespace-pre-wrap.overflow-y-auto.bg-slate-50');
     await outputLocator.waitFor({ state: 'visible', timeout: timeout });
