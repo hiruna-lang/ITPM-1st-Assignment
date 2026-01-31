@@ -11,7 +11,7 @@ test.describe('SwiftTranslator Singlish → Sinhala', () => {
     await page.fill(
       'textarea[placeholder="Input Your Singlish Text Here."]',
       inputText
-    );
+    );  
 
     // Wait for output div to appear and have text
     const outputLocator = page.locator('div.whitespace-pre-wrap.overflow-y-auto.bg-slate-50');
